@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_NAME } from "@/lib/site-identity";
 
 type ProgramImageMetadataOptions = {
   title: string;
@@ -34,7 +35,7 @@ export function programImageMetadata({
       description,
       url: absoluteUrl,
       type: "article",
-      siteName: "대전 초근목피 한의원",
+      siteName: SITE_NAME,
       images: [
         {
           url: absoluteImage,
