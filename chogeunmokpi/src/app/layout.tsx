@@ -10,7 +10,7 @@ import { clinicInfo } from "@/lib/site-data";
 // 이 샌드박스는 fonts.googleapis.com 접근이 막혀 있어 시스템 폰트로 대체했습니다.
 
 const homeDescription =
-  "대전 유성구 반석동 한의원, 초근목피한의원입니다. 오래 지속되거나 반복되는 소화기·피부·수면 문제 등 만성·난치성 질환을 진료합니다. 증상과 병력, 생활습관을 함께 살펴 개인별 치료 방향을 안내합니다.";
+  "대전 유성구 반석동 초근목피한의원. 만성·난치성 질환의 증상과 생활습관을 함께 살핍니다. 진료과목을 확인하고 편하게 예약하세요.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.cgmphani.com"),
